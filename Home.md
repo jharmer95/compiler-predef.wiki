@@ -6,7 +6,7 @@ Pages:
 
 * Home (this page)
 * Compiler Identification
-* Language Standards
+* [Language Standards](../Language-Standards)
   * Language Features
 * Standard Libraries
   * Library Features
