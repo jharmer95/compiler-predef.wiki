@@ -7,7 +7,7 @@ Pages:
 * [Home](Home)
 * Compiler Identification
 * Language Standards (this page)
-  * Language Features
+  * [Language Features](#c++-standard-language-features)
 * Standard Libraries
   * Library Features
 * Other Standards
@@ -47,3 +47,22 @@ Pages:
 \*\* C++23 has not yet been fully ratified by the C++ ISO committee
 
 **NOTE:** If using Microsoft's Visual C++ compiler (MSVC), you _must_ add the flag `/Zc:__cplusplus` to get an accurate value of the `__cplusplus` macro. Otherwise it will always define it as `199711L` (C++98). This flag is only available for Visual Studio 2017 and newer.
+
+### C++ Standard Language Features
+
+As of C++20, C++ compilers must define macros to test whether a particular language feature is supported by a compiler (though often these macros existed before or have been "back-ported" to older standards). For the similar tests regarding C++ standard library features, see [here](Standard-Libraries#c++-standard-library-features).
+
+#### C++ Attributes
+
+| Attribute | C++ Standard | Macro | Value |
+| --------- | ------------ | ----- | ----- |
+| `[[carries_dependency]]` | C++11 | `__has_cpp_attribute(carries_dependency)` | `200809L` |
+| `[[deprecated]]` | C++14 | `__has_cpp_attribute(deprecated)` | `201309L` |
+| `[[fallthrough]]` | C++17 | `__has_cpp_attribute(fallthrough)` | `201603L` |
+| `[[likely]]` | C++20 | `__has_cpp_attribute(likely)` | `201803L` |
+| `[[maybe_unused]]` | C++17 | `__has_cpp_attribute(maybe_unused)` | `201603L` |
+| `[[no_unique_address]]` | C++20 | `__has_cpp_attribute(no_unique_address)` | `201803L` |
+| `[[nodiscard]]` | C++17 | `__has_cpp_attribute(nodiscard)` | `201603L` |
+| `[[nodiscard("reason")]]` | C++20 | `__has_cpp_attribute(nodiscard)` | `201907L` |
+| `[[noreturn]]` | C++11 | `__has_cpp_attribute(noreturn)` | `200809L` |
+| `[[unlikely]]` | C++20 | `__has_cpp_attribute(unlikely)` | `201803L` |
