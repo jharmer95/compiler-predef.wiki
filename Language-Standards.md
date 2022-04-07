@@ -7,7 +7,7 @@ Pages:
 * [Home](Home)
 * Compiler Identification
 * Language Standards (this page)
-  * [Language Features](#c++-standard-language-features)
+  * [Language Features](#c-standard-language-features)
 * Standard Libraries
   * Library Features
 * Other Standards
@@ -50,7 +50,7 @@ Pages:
 
 ### C++ Standard Language Features
 
-As of C++20, C++ compilers must define macros to test whether a particular language feature is supported by a compiler (though often these macros existed before or have been "back-ported" to older standards). For the similar tests regarding C++ standard library features, see [here](Standard-Libraries#c++-standard-library-features).
+As of C++20, C++ compilers must define macros to test whether a particular language feature is supported by a compiler (though often these macros existed before or have been "back-ported" to older standards). For the similar tests regarding C++ standard library features, see [here](Standard-Libraries#c-standard-library-features).
 
 #### C++ Attributes
 
