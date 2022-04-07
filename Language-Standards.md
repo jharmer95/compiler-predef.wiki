@@ -52,6 +52,8 @@ Pages:
 
 As of C++20, C++ compilers must define macros to test whether a particular language feature is supported by a compiler (though often these macros existed before or have been "back-ported" to older standards). For the similar tests regarding C++ standard library features, see [here](Standard-Libraries#c-standard-library-features).
 
+Tables adapted from [this page](https://en.cppreference.com/w/cpp/feature_test) of the great resource, [cppreference.com](https://en.cppreference.com)
+
 #### C++11 Features
 
 | Feature | Macro | Value |
