@@ -7,7 +7,7 @@ Pages:
 * Home (this page)
 * Compiler Identification
 * [Language Standards](Language-Standards)
-  * Language Features
+  * [Language Features](Language-Standards#c-standard-language-features)
 * Standard Libraries
   * Library Features
 * Other Standards
