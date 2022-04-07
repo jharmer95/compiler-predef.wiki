@@ -59,7 +59,7 @@ Tables adapted from [this page](https://en.cppreference.com/w/cpp/feature_test) 
 | Feature | Macro | Value |
 | ------- | ----- | ----- |
 | Alias templates | `__cpp_alias_templates` | `200704L` |
-| Attributes | `__cpp_attributes` | `200809L` |
+| Attributes (see [section below](#c-attributes) for more details) | `__cpp_attributes` | `200809L` |
 | `constexpr` | `__cpp_constexpr` | `200704L` |
 | Generation of function and variable definitions when needed for constant evaluation (DR) | `__cpp_constexpr_in_decltype` | `201711L` |
 | `decltype` | `__cpp_decltype` | `200707L` |
